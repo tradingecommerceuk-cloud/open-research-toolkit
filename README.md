@@ -2,6 +2,18 @@
 
 Free practical resources for evidence-based research, competitive intelligence and responsible AI-assisted analysis.
 
+## Downloadable templates
+
+| Resource | Format | Use |
+|---|---|---|
+| [Evidence brief](templates/evidence-brief.md) | Markdown | Evidence synthesis and decision support |
+| [Competitor comparison](templates/competitor-comparison.csv) | CSV | Compare offerings and pricing in a spreadsheet |
+| [Dataset quality checklist](templates/data-quality-checklist.md) | Markdown | Data validation and reproducibility |
+| [Website usability review](templates/usability-review.md) | Markdown | Prioritise user experience improvements |
+| [AI research verification workflow](templates/ai-research-verification.md) | Markdown | Audit AI-assisted research before publication |
+
+Start with a template, fill in your own evidence, and adapt it to your project. No account or payment is required to use the templates.
+
 ## 1. Evidence brief template
 
 - Decision or research question:
