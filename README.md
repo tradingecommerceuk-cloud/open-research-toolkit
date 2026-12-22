@@ -2,6 +2,17 @@
 
 Free practical resources for evidence-based research, competitive intelligence and responsible AI-assisted analysis.
 
+## Free executable tool: Research Evidence Auditor
+
+Run locally with Python 3.9 or later; no API key, installation of dependencies or network access required.
+
+```sh
+python tools/research_audit.py tools/example.csv
+python -m unittest discover -s tools
+```
+
+The [auditor](tools/research_audit.py) reports missing claims, sources and evidence, unrecognised source formats, and rows not marked verified. It produces JSON output. The coverage score measures structural completeness and user-entered verification status, not factual accuracy. It does not retrieve sources or validate citations against original publications.
+
 ## Downloadable templates
 
 | Resource | Format | Use |
