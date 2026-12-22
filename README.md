@@ -2,6 +2,10 @@
 
 Free practical resources for evidence-based research, competitive intelligence and responsible AI-assisted analysis.
 
+## Browser edition
+
+[Download the standalone HTML tool](docs/index.html) and open it locally in your browser. No installation, account or API key is required. GitHub Pages hosting is pending activation.
+
 ## Free executable tool: Research Evidence Auditor
 
 Run locally with Python 3.9 or later; no API key, installation of dependencies or network access required.
