@@ -4,7 +4,9 @@ Free practical resources for evidence-based research, competitive intelligence a
 
 ## Browser edition
 
-[Download the standalone HTML tool](docs/index.html) and open it locally in your browser. No installation, account or API key is required. GitHub Pages hosting is pending activation.
+**[Open the free Research Evidence Auditor in your browser](https://tradingecommerceuk-cloud.github.io/open-research-toolkit/)** — no installation, account or API key is required. Your entries stay in your browser.
+
+Alternatively, [download the standalone HTML tool](docs/index.html) and open it locally.
 
 ## Free executable tool: Research Evidence Auditor
 
