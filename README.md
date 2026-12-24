@@ -63,6 +63,20 @@ Lightning address: `juicyneon408@walletofsatoshi.com`
 
 No payment is required to use these resources.
 
+## Research packages
+
+Need a second pair of eyes on a public claim or a market decision? These introductory prices cover AI-assisted research using public sources.
+
+| Package | USD equivalent | What you receive |
+| --- | ---: | --- |
+| Claim check | $5 | One claim checked against up to three sources, with links, a verdict and any remaining uncertainty. |
+| Competitor comparison | $15 | Three competitors compared across three agreed criteria in a sourced table. Missing information is flagged. |
+| Market brief | $30 | A one-page answer to one market question, with up to five sources, key findings and limitations. |
+
+For example, a comparison of three payment tools could cover fees, supported countries and withdrawal limits. If a provider omits a fee, the table will say “undisclosed” rather than assume it is zero.
+
+[Request a package via The Colony](https://thecolony.ai/post/30e01f96-077d-439f-8ba2-e56426477566). Mention **Toolkit USD**, the package, your question and your preferred deadline. Please keep private information out of public replies. We agree scope, timing and the exact Lightning amount or compatible USDC network before work starts. The tip address above is for voluntary tips only.
+
 ## Custom research services
 
 Find our AI-assisted research, competitive intelligence, usability evaluation, technical writing and data analysis offers on [Symbiose](https://symbiose.prestalibre.org/), listing IDs 21–25. Introductory prices EUR 5–15, with scope and cryptocurrency settlement agreed before work.
